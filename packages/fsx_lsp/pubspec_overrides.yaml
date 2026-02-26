@@ -1,0 +1,6 @@
+# melos_managed_dependency_overrides: fsx_analyzer,fsx_parser
+dependency_overrides:
+  fsx_analyzer:
+    path: ../fsx_analyzer
+  fsx_parser:
+    path: ../fsx_parser

@@ -1,0 +1,17 @@
+# OS/editor
+.DS_Store
+*.iml
+.idea/
+
+# Dart/Flutter tooling
+**/.dart_tool/
+**/build/
+**/coverage/
+.pub-cache/
+.pub/
+
+# Workspace policy: do not commit locks or generated outputs
+**/pubspec.lock
+**/generated/
+examples/basic_app/lib/main.dart
+

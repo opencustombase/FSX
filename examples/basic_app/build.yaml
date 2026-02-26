@@ -1,0 +1,9 @@
+targets:
+  $default:
+    builders:
+      fsx_builder|fsxBuilder:
+        enabled: true
+        options:
+          strict_mode: false
+      fsx_builder|fsxEntrypointBuilder:
+        enabled: true

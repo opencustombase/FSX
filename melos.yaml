@@ -1,0 +1,65 @@
+name: fsx_workspace
+
+packages:
+  - packages/**
+
+scripts:
+  test:parser:
+    run: dart run melos exec --scope=fsx_parser -- dart test
+    description: Run parser package tests.
+
+  test:analyzer:
+    run: dart run melos exec --scope=fsx_analyzer -- dart test
+    description: Run analyzer package tests.
+
+  test:codegen:
+    run: dart run melos exec --scope=fsx_codegen -- dart test
+    description: Run codegen package tests.
+
+  test:builder:
+    run: dart run melos exec --scope=fsx_builder -- dart test
+    description: Run builder package tests.
+
+  test:all:
+    run: dart run melos exec -- dart test
+    description: Run all package tests.
+
+  test:codegen-output:
+    run: dart run melos exec --scope=fsx_codegen -- dart test test/codegen_output_test.dart
+    description: Verify codegen output snapshots.
+
+  test:codegen-goldens:
+    run: dart run melos exec --scope=fsx_codegen -- dart test test/golden_codegen_test.dart
+    description: Run fixture-based codegen golden snapshots.
+
+  format:
+    run: dart run melos exec -- dart format lib test
+    description: Format Dart sources in all packages.
+
+  analyze:
+    run: dart run melos exec -- dart analyze
+    description: Run static analysis in all packages.
+
+  test:
+    run: melos run test:all
+    description: Run tests in all packages.
+
+  ci:
+    run: dart run melos run format && dart run melos run analyze && dart run melos run test:all
+    description: Run format, analyze, and all tests.
+
+  bench:compile:
+    run: dart run melos exec --scope=fsx -- dart run benchmark/compile_benchmark.dart
+    description: Run FSX compile throughput benchmark.
+
+  migrate:build-yaml:
+    run: dart run melos exec --scope=fsx_builder -- dart run bin/fsx_migrate.dart
+    description: Apply FSX build.yaml config codemod in current package directory.
+
+  cli:analyze:
+    run: dart run melos exec --scope=fsx -- dart run bin/fsx.dart analyze
+    description: Run FSX CLI analyze command (append file path/flags manually).
+
+  lsp:serve:
+    run: dart run melos exec --scope=fsx_lsp -- dart run bin/fsx_lsp.dart
+    description: Run experimental FSX LSP server over stdio.

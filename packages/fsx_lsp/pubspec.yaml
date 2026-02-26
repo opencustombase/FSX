@@ -1,0 +1,17 @@
+name: fsx_lsp
+description: Minimal Language Server Protocol shell for FSX diagnostics.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  fsx_parser:
+    path: ../fsx_parser
+  fsx_analyzer:
+    path: ../fsx_analyzer
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.8

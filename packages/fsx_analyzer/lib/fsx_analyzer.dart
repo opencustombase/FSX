@@ -1,0 +1,9 @@
+export 'src/prop_spec.dart';
+export 'src/component_spec.dart';
+export 'src/symbol_kind.dart';
+export 'src/symbol.dart';
+export 'src/symbol_table.dart';
+export 'src/component_registry.dart';
+export 'src/analysis_error.dart';
+export 'src/analysis_result.dart';
+export 'src/fsx_analyzer_impl.dart';

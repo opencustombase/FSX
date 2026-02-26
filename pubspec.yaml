@@ -1,0 +1,9 @@
+name: fsx_workspace
+description: Workspace tooling for FSX monorepo.
+publish_to: none
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dev_dependencies:
+  melos: ^7.4.0

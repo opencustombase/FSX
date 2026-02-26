@@ -1,0 +1,21 @@
+export 'src/source_span.dart';
+export 'src/token_type.dart';
+export 'src/token.dart';
+export 'src/lexer.dart';
+export 'src/parse_error.dart';
+export 'src/parse_result.dart';
+export 'src/fsx_parser_impl.dart';
+
+export 'src/ast/fsx_node.dart';
+export 'src/ast/fsx_value.dart';
+export 'src/ast/fsx_file.dart';
+export 'src/ast/fsx_code_block.dart';
+export 'src/ast/fsx_component_directive.dart';
+export 'src/ast/fsx_element.dart';
+export 'src/ast/fsx_attribute.dart';
+export 'src/ast/fsx_props_block.dart';
+export 'src/ast/fsx_lifecycle_block.dart';
+export 'src/ast/fsx_text.dart';
+export 'src/ast/fsx_interpolation.dart';
+export 'src/ast/fsx_expression_node.dart';
+export 'src/ast/fsx_import_directive.dart';
